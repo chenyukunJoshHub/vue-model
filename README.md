@@ -1,3 +1,5 @@
+
+
 # vue-model
 
 > A Vue.js project
@@ -32,7 +34,7 @@ build --  webpack打包程序
 
 config --  index.js   proxyTable 修改反代理
 
-mockserver -- nodejs 模拟后端post接口  本地开发前调试
+mockserver -- nodejs 模拟后端post接口（POST /api/products）  本地开发前调试
 
 src -- vue文件 vuex + vux +  vue-router + 
 
